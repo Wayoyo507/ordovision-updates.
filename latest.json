@@ -14,9 +14,9 @@
                     "sha256":  "bde3024ba692c5873e594f2743a125dd3977b1f36b3bf8f622c84cb8bb9c7fcf"
                 },
     "windowsUi":  {
-                      "version":  "0.1.76",
+                      "version":  "0.1.77",
                       "minShell":  "0.1.18",
-                      "url":  "https://github.com/Wayoyo507/ordovision-updates%2E/releases/download/interfaz-0.1.76/OrdoVision-Interfaz-0.1.76.json.gz",
-                      "sha256":  "eb563046e3540c594b662262814828a343e3403640758cea9fad4d4b891e2680"
+                      "url":  "https://github.com/Wayoyo507/ordovision-updates%2E/releases/download/interfaz-0.1.77/OrdoVision-Interfaz-0.1.77.json.gz",
+                      "sha256":  "e920b49073c33d6b92316bc85990c3fadf8548776389d785b4aff8bf3a6a1b26"
                   }
 }

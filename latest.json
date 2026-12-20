@@ -8,10 +8,10 @@
                 },
     "android":  {
                     "appId":  "com.ordovision.resort.operations",
-                    "version":  "1.1.62",
-                    "versionCode":  73,
-                    "url":  "https://github.com/Wayoyo507/ordovision-updates%2E/releases/download/android-1.1.62/OrdoVision-Android-1.1.62.apk",
-                    "sha256":  "45e7aa7d282a0cab3280671c37480adfe5a352eaa87cf3c172980e18623036e5"
+                    "version":  "1.1.63",
+                    "versionCode":  74,
+                    "url":  "https://github.com/Wayoyo507/ordovision-updates%2E/releases/download/android-1.1.63/OrdoVision-Android-1.1.63.apk",
+                    "sha256":  "a6590de786ca2afec18ad45a227f297cae1b9d2cd7520506e017f4dfcecca260"
                 },
     "windowsUi":  {
                       "version":  "0.1.105",
